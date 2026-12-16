@@ -1,0 +1,4 @@
+{
+  "note": "Optional. Trials that run inside an agent app's subscription have no per-token bill, so tokens are the cost measure. Add a model here (USD per million input and output tokens) only to price runs that are billed per token.",
+  "models": {}
+}

@@ -1,0 +1,9 @@
+{
+  "note": "Test scene: small things at easy, far and awkward places for both hands, plus a wide flat thing for two hands.",
+  "objects": [
+    {"id": "cube_a", "shape": "box", "size_mm": [30, 30, 30], "board_mm": [180, -40], "yaw_deg": 20, "mass_g": 40, "rgba": ".8 .2 .2 1"},
+    {"id": "tube", "shape": "cylinder", "lying": true, "size_mm": [22, 75], "board_mm": [-60, -40], "yaw_deg": 10, "mass_g": 25, "rgba": ".08 .08 .09 1"},
+    {"id": "open_box", "shape": "container", "size_mm": [130, 90, 55], "wall_mm": 3, "board_mm": [60, -10], "yaw_deg": 0, "mass_g": 80, "rgba": ".95 .95 .95 1"},
+    {"id": "flat_board", "shape": "box", "size_mm": [150, 110, 22], "board_mm": [45, -150], "yaw_deg": 0, "mass_g": 250, "rgba": ".2 .45 .7 1"}
+  ]
+}

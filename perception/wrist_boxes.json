@@ -1,0 +1,5 @@
+{
+  "note": "Where the space just between the jaw tips sits in each wrist picture: [x0, y0, x1, y1] as fractions of width and height. Real boxes were read off the 2026-12-12 wrist photos (a held lipstick in the left jaw, a plush ear in the right). Twin boxes were read off its renders. Re-check them if a camera mount moves.",
+  "real": {"left_wrist": [0.38, 0.55, 0.58, 0.85], "right_wrist": [0.36, 0.62, 0.56, 0.86]},
+  "twin": {"left_wrist": [0.42, 0.48, 0.55, 0.78], "right_wrist": [0.32, 0.58, 0.48, 0.82]}
+}

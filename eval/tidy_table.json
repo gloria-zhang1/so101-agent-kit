@@ -1,0 +1,45 @@
+{
+  "task": "tidy_table",
+  "goal": "Tidy a cluttered table: every item ends up in the container it belongs in, without knocking other things around.",
+  "note": "Steps get harder one way at a time. A run-time model, tool level and station are compared on the same step. Real trials: the person sets the table as the step describes and names the objects in the instruction. Twin trials: eval.real_tasks.twin_scene(step, seed) builds a random table for the step, and the twin grades itself from the true poses.",
+  "steps": [
+    {
+      "step": 1,
+      "name": "one item into a box",
+      "real_setup": "One small item and one open box, both clear of anything else, both inside the arms' comfortable reach (10-30 cm from a base). Move the item to a new spot each trial.",
+      "instruction": "Put the {item} into the {container}.",
+      "pass": "The item is inside the container."
+    },
+    {
+      "step": 2,
+      "name": "different kinds of item",
+      "real_setup": "As step 1, with a different kind of item each trial: soft, round and rolling, flat, tall and narrow, heavy.",
+      "instruction": "Put the {item} into the {container}.",
+      "pass": "The item is inside the container."
+    },
+    {
+      "step": 3,
+      "name": "the item among clutter",
+      "real_setup": "As step 1, with 3-5 other things within a few centimetres of the item, some closer than the open jaw needs.",
+      "instruction": "Put the {item} into the {container}. Leave everything else where it is.",
+      "pass": "The item is inside the container.",
+      "strict": "Nothing else moved more than 1.5 cm."
+    },
+    {
+      "step": 4,
+      "name": "the item needs a first move",
+      "real_setup": "As step 1, with the item where a direct grasp fails: against the box or another wall, at the edge of reach, or lying so the jaw cannot close across it.",
+      "instruction": "Put the {item} into the {container}.",
+      "pass": "The item is inside the container."
+    },
+    {
+      "step": 5,
+      "name": "tidy the table",
+      "real_setup": "3-5 items and two containers spread over the table, with a sorting rule in the instruction. The rule must be decidable from the pictures alone (round vs square-cornered, or by colour): on 2026-12-12 'blocks vs everything else' made a flat tile ambiguous and 7 of 8 twin runs filed it as a block.",
+      "instruction": "Tidy the table: {rule}.",
+      "pass": "Every item is inside the container the rule gives.",
+      "strict": "Containers moved less than 2 cm."
+    }
+  ],
+  "stages": ["see and choose", "approach", "contact", "object moved", "grasp and carry", "placed", "placed strict"]
+}

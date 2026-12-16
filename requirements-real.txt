@@ -1,0 +1,3 @@
+# Add for real SO-101 arms (the motor bus and calibration files).
+-r requirements.txt
+lerobot[feetech]==0.7.0      # the SO-101 servos (Feetech STS3215) come with the feetech extra

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.venv/
+.venv-*/
+.env
+.env.*
+
+# Your own station: real serial ports, measured calibration and arm state. Never published.
+station/
+# Run folders: camera recordings, logs and trial results.
+runs/
+# Built caches (the reach map is rebuilt when missing).
+.cache/
+# Claude Code: personal settings stay local.
+.claude/settings.local.json

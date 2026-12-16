@@ -1,0 +1,10 @@
+so101-agent-kit
+Copyright 2026 the so101-agent-kit authors
+
+This product includes software developed under the Apache License 2.0.
+
+sim_assets/robotstudio_so101/ contains the SO-101 robot description (MJCF and STL meshes) from
+MuJoCo Menagerie (https://github.com/google-deepmind/mujoco_menagerie), commit
+0059d4335f8156206f63a35662313385f7ad6d74, licensed under the Apache License 2.0. It is derived
+from The Robot Studio's SO-ARM100 simulation files (https://github.com/TheRobotStudio/SO-ARM100).
+Its license is in sim_assets/robotstudio_so101/LICENSE.

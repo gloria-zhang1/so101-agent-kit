@@ -1,0 +1,25 @@
+name = "bimanual rack: two followers, overhead tower camera, two wrist cameras"
+
+# Left and right are named as the overhead camera sees them: stand behind the arms and look the way they
+# reach. If you face the arms from across the table, they are swapped: the "left" arm is on your right.
+
+[[arms]]
+name = "left"
+port = "/dev/tty.usbmodemXXXXXXXX"
+lerobot_id = "follower_left"
+
+[[arms]]
+name = "right"
+port = "/dev/tty.usbmodemXXXXXXXX"
+lerobot_id = "follower_right"
+
+[cameras.tower]
+device = 1
+
+[cameras.left_wrist]
+device = 0
+arm = "left"
+
+[cameras.right_wrist]
+device = 2
+arm = "right"

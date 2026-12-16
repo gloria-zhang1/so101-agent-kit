@@ -1,0 +1,62 @@
+{
+ "name": "real eval v1-lite",
+ "note": "The real-arm evaluation set used on the station this kit was built on (2026-12-13): five tasks with 4 trials each. Each sitting runs every task once per setup (A, then B); two sittings give 4 trials per task. The objects are that station's; make your own set from your own things.",
+ "sittings": 2,
+ "agent": "codex",
+ "model": "gpt-6.3-astra",
+ "tools": "skills",
+ "minutes": 20,
+ "tasks": [
+  {
+   "id": "t1",
+   "step": 1,
+   "instruction": "Put the lipstick into the white box.",
+   "tests": "locate, hand choice, grasp of a round thing lying down (it has slipped and rolled before), place",
+   "setups": {
+    "A": "Lipstick lying down about 20 cm in front of the left arm, pointing away from it. White box in front of the right arm.",
+    "B": "Lipstick lying down about 20 cm in front of the right arm, pointing away from it. White box in front of the left arm."
+   }
+  },
+  {
+   "id": "t2",
+   "step": 2,
+   "instruction": "Put the cloth into the white box.",
+   "tests": "soft thing: pinch from above, the soft-hold check and the wrist picture",
+   "setups": {
+    "A": "Cloth bunched into a loose heap about 20 cm in front of the left arm. White box in front of the right arm.",
+    "B": "Cloth bunched into a loose heap about 20 cm in front of the right arm. White box in front of the left arm."
+   }
+  },
+  {
+   "id": "t3",
+   "step": 3,
+   "instruction": "Put the lipstick into the white box. Leave everything else where it is.",
+   "tests": "clutter: an approach the jaws fit through; the strict check that nothing else moved",
+   "setups": {
+    "A": "Lipstick lying down in the middle, in front of both arms. Pen, candle cup and snack packet each 3-5 cm from it, around it. White box in front of the right arm.",
+    "B": "As A, with the white box in front of the left arm."
+   }
+  },
+  {
+   "id": "t4",
+   "step": 4,
+   "instruction": "Put the lipstick into the white box.",
+   "tests": "a first move: the lipstick touches the box from outside, so the jaw cannot come down beside it on that side",
+   "setups": {
+    "A": "White box in the middle. Lipstick lying down against the outside of the box wall that faces the left arm.",
+    "B": "White box in the middle. Lipstick lying down against the outside of the box wall that faces the right arm."
+   }
+  },
+  {
+   "id": "t5",
+   "step": 5,
+   "instruction": "Tidy the table: hard things into the white box, soft things into the bowl.",
+   "tests": "many steps, sorting by a rule, recovering from failures",
+   "needs": "a second open container (a bowl or small bin), called 'the bowl' in the instruction",
+   "setups": {
+    "A": "Lipstick, pen and cloth spread in front of both arms. White box in front of the right arm, bowl in front of the left arm.",
+    "B": "As A, with the white box in front of the left arm and the bowl in front of the right arm."
+   }
+  }
+ ]
+}

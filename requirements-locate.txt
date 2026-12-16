@@ -1,0 +1,6 @@
+# Optional: SAM 2.1 outlines for `locate`. Without it, locate falls back to GrabCut.
+# The model checkpoint (about 184 MB) downloads from Hugging Face on first use.
+-r requirements.txt
+torch==2.15.0
+sam2==1.1.0
+huggingface_hub

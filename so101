@@ -1,0 +1,25 @@
+#!/bin/sh
+# so101: the one command for the arms and the twin (simulator). Run it from this folder.
+#
+#   ./so101 doctor              what is installed, and what is missing
+#   ./so101 --twin look         the twin: no hardware needed
+#   ./so101 look                the real arms and cameras (after setup)
+#   ./so101 record start        record this session: the cameras, every command, the joints (stop: record stop)
+#
+# Every other word goes to harness/real_bench.py: look, state, where, locate, changes, run, fold,
+# skills, cameras. docs/OPERATING.md explains each one.
+#
+# Python: $SO101_PYTHON when set, else this folder's .venv, else python3.
+here=$(cd "$(dirname "$0")" && pwd) || exit 1
+py=${SO101_PYTHON:-}
+if [ -z "$py" ]; then
+  if [ -x "$here/.venv/bin/python" ]; then py="$here/.venv/bin/python"; else py=python3; fi
+fi
+cd "$here" || exit 1
+export PYTHONUNBUFFERED=1   # print each line as it happens, in a pipe or an agent's terminal too
+case "$1" in
+  doctor) shift; exec "$py" -m harness.doctor "$@" ;;
+  record) shift; exec "$py" -m eval.session "$@" ;;
+  ""|-h|--help|help) exec "$py" -m harness.real_bench --help ;;
+  *) exec "$py" -m harness.real_bench "$@" ;;
+esac
